@@ -1,0 +1,11 @@
+{
+    "version":  "0.2.0",
+    "notes":  "Updates itself from now on. A setup guide after sign-in checks your microphone, computer audio, notifications and calendars. Keep recordings to play them back from the meeting page. Launch at login, the tray icon on the taskbar, and a dark appearance.",
+    "pub_date":  "2026-12-15T10:11:12Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWXEvS2lnZCtaM3Q3dDJWR3h1NE8xeWl3RUxvNlZ6QlZuS3gxTlk5ZlhGTWNsWnlHVDNhSnBzcWdBOWt0WklHcFZFajQ1MHFBMVNlUktqK2ZLeFcxUWFXaGYvT21KNkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzI3MTE2CWZpbGU6R3JlZW5QVCBNZWV0aW5ncyAoRGV2ZWxvcClfMC4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4wCjJQNUdnZnFkV0hxK1RNdjFWUittTnZPaUYyS08yTXgxYmQ5TFJ4K05vVlRrMmx4NHhma3docTkyVXRaY2hSN21xQXA0Ujg1Ym5MdDZwRXZLVFF3RUFBPT0K",
+                                             "url":  "https://github.com/Green-PT/greenpt-meetings-releases/releases/download/windows-production-0.2.0/GreenPT-Meetings-windows-production-0.2.0-x64-setup.exe"
+                                         }
+                  }
+}

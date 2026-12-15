@@ -4,6 +4,14 @@
         <title>GreenPT Meetings</title>
         <item>
             <title>1.2.3</title>
+            <pubDate>Tue, 15 Dec 2026 10:19:44 +0000</pubDate>
+            <sparkle:version>219</sparkle:version>
+            <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Green-PT/greenpt-meetings-releases/releases/download/production-1.2.3-219/GreenPT-Meetings-production-1.2.3-219.dmg" length="6270677" type="application/octet-stream" sparkle:edSignature="DbLS0UkcgdSKmao7gSZkrHxQCJV71EjAtGn7HgXT0Pwt8sj1sQpx22+mL+Qj2BYDwYohkLrVlPdJRuiPGf9NAQ=="/>
+        </item>
+        <item>
+            <title>1.2.3</title>
             <pubDate>Tue, 15 Dec 2026 09:22:18 +0000</pubDate>
             <sparkle:version>215</sparkle:version>
             <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/Green-PT/greenpt-meetings-releases/releases/download/production-1.2.3-212/GreenPT-Meetings-production-1.2.3-212.dmg" length="6270678" type="application/octet-stream" sparkle:edSignature="QZkO2wvMFkNbLSfHCOg/J3AHZ+Y/ze/B0FWA77z56KEs/zC3Aaa49poG/0sY4JHqrs3OVtX0mGdh6JrUKDtXAg=="/>
-        </item>
-        <item>
-            <title>1.2.3</title>
-            <pubDate>Sat, 12 Dec 2026 07:42:49 +0000</pubDate>
-            <sparkle:version>182</sparkle:version>
-            <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/Green-PT/greenpt-meetings-releases/releases/download/production-1.2.3-182/GreenPT-Meetings-production-1.2.3-182.dmg" length="6263509" type="application/octet-stream" sparkle:edSignature="BSnhZqBdCBGDEVBvMrQmfBGUBTOtdfTinmt6VjBJdIOq4TQWXjnwYF9YgeREKNSlaiUTiCrZpSKOFD2A+SVDAA=="/>
         </item>
     </channel>
 </rss>

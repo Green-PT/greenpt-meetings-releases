@@ -4,6 +4,14 @@
         <title>GreenPT Meetings</title>
         <item>
             <title>1.2.3</title>
+            <pubDate>Tue, 15 Dec 2026 20:01:08 +0000</pubDate>
+            <sparkle:version>227</sparkle:version>
+            <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Green-PT/greenpt-meetings-releases/releases/download/production-1.2.3-227/GreenPT-Meetings-production-1.2.3-227.dmg" length="6270678" type="application/octet-stream" sparkle:edSignature="bB4+MZL7+kTyAS9PRESomdw0/EaA1dOmhieTQdBt1j6GxdyyS11sHjR/M6lg72dougQmSB6P84Gv8aagpEdYBw=="/>
+        </item>
+        <item>
+            <title>1.2.3</title>
             <pubDate>Tue, 15 Dec 2026 15:32:29 +0000</pubDate>
             <sparkle:version>223</sparkle:version>
             <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/Green-PT/greenpt-meetings-releases/releases/download/production-1.2.3-221/GreenPT-Meetings-production-1.2.3-221.dmg" length="6270678" type="application/octet-stream" sparkle:edSignature="tvb2hVqw1YpM4EmoyiRK7tBW57npZdtLbLF12l3b0T1Nl3wtX8puZ5gGVhU4wUq8qu55Vh54gCVGLAxhotEqDw=="/>
-        </item>
-        <item>
-            <title>1.2.3</title>
-            <pubDate>Tue, 15 Dec 2026 10:19:44 +0000</pubDate>
-            <sparkle:version>219</sparkle:version>
-            <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/Green-PT/greenpt-meetings-releases/releases/download/production-1.2.3-219/GreenPT-Meetings-production-1.2.3-219.dmg" length="6270677" type="application/octet-stream" sparkle:edSignature="DbLS0UkcgdSKmao7gSZkrHxQCJV71EjAtGn7HgXT0Pwt8sj1sQpx22+mL+Qj2BYDwYohkLrVlPdJRuiPGf9NAQ=="/>
         </item>
     </channel>
 </rss>

@@ -3,6 +3,14 @@
     <channel>
         <title>GreenPT Meetings</title>
         <item>
+            <title>1.3.0</title>
+            <pubDate>Fri, 18 Dec 2026 07:58:41 +0000</pubDate>
+            <sparkle:version>248</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Green-PT/greenpt-meetings-releases/releases/download/production-1.3.0-248/GreenPT-Meetings-production-1.3.0-248.dmg" length="6703830" type="application/octet-stream" sparkle:edSignature="L6s40Ktvvk0osoyhsWotCpFx+BQCWjCJDzMxSOsvZKgHU3mZWmLpPEGRhqirROgFBP5kbU0ouL5m4ae4F2VZBA=="/>
+        </item>
+        <item>
             <title>1.2.3</title>
             <pubDate>Tue, 15 Dec 2026 20:01:08 +0000</pubDate>
             <sparkle:version>227</sparkle:version>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/Green-PT/greenpt-meetings-releases/releases/download/production-1.2.3-223/GreenPT-Meetings-production-1.2.3-223.dmg" length="6270677" type="application/octet-stream" sparkle:edSignature="AV+5nBKjOuFnHYpG1d2LHY2d2eqDaev9eF99J6Zj2p8TScZ5d8fT+yX5sywhPOquVAShq7uE0Q92lWruqFdSAA=="/>
-        </item>
-        <item>
-            <title>1.2.3</title>
-            <pubDate>Tue, 15 Dec 2026 12:47:36 +0000</pubDate>
-            <sparkle:version>221</sparkle:version>
-            <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/Green-PT/greenpt-meetings-releases/releases/download/production-1.2.3-221/GreenPT-Meetings-production-1.2.3-221.dmg" length="6270678" type="application/octet-stream" sparkle:edSignature="tvb2hVqw1YpM4EmoyiRK7tBW57npZdtLbLF12l3b0T1Nl3wtX8puZ5gGVhU4wUq8qu55Vh54gCVGLAxhotEqDw=="/>
         </item>
     </channel>
 </rss>
